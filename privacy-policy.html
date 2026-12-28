@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en" data-type="software" data-radius="soft" data-buttons="solid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ConnectGuard Privacy Policy</title>
+<meta name="description" content="ConnectGuard processes Upwork listings locally in Chrome, stores settings and proposal logs on your device, and transmits only an optional Polar.sh Pro license key.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..700&family=JetBrains+Mono:wght@400..500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<style>
+:root {
+  --p-bg: #0f0f0f; --p-surface: #1a1a1a; --p-ink: #ffffff; --p-muted: #8f8f8f;
+  --p-accent: #dafa9c; --p-accent-ink: #0f0f0f; --p-action: #dafa9c; --p-action-ink: #0f0f0f;
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-text: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+  --display-weight: 400;
+  --display-tracking: -0.035em;
+}
+.policy-main { padding: calc(var(--nav) + var(--s-8)) 0 var(--s-9); }
+.policy-wrap { max-width: 720px; }
+.policy-meta { margin-top: var(--s-3); padding-bottom: var(--s-5); border-bottom: 1px solid var(--line); color: var(--muted); font-size: var(--t-small); }
+.policy-body { display: grid; gap: var(--s-6); margin-top: var(--s-7); }
+.policy-body h2 { font-size: 22px; line-height: 1.3; margin: 0 0 var(--s-2); }
+.policy-body p { margin: 0; color: color-mix(in oklab, var(--ink) 88%, var(--bg)); max-width: 62ch; }
+.policy-body code { font-family: var(--font-mono); font-size: 14px; padding: 2px 6px; border-radius: 6px; background: var(--surface); color: var(--ink); }
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="dots" aria-hidden="true"></span>ConnectGuard</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item"><a class="nav__link" href="index.html#features">Features</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#audit">Audit</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#pricing">Pricing</a></div>
+      <div class="nav__item"><a class="nav__link" href="privacy-policy.html" aria-current="page">Privacy</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="index.html#pricing">Start 7-day free trial</a>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="policy-main">
+  <div class="wrap">
+    <div class="policy-wrap">
+      <h1>ConnectGuard Privacy Policy</h1>
+      <p class="policy-meta">Effective Date: December 25, 2026</p>
+
+      <div class="policy-body">
+        <section>
+          <h2>1. Summary</h2>
+          <p>ConnectGuard is a local-first Chrome extension for Upwork freelancers. We do not collect, transmit, sell, or share your Upwork account details, Upwork job content, or browsing history.</p>
+        </section>
+
+        <section>
+          <h2>2. Upwork Data Processed Locally</h2>
+          <p>When you visit <code>https://www.upwork.com/*</code>, ConnectGuard reads visible job listing text solely inside your browser to calculate quality scores, apply your filter rules, surface client insights, convert Connects to USD, and estimate net payouts. This content is processed in your browser and never sent to any external server. Only job IDs you dismiss and proposals you log are saved locally on your device.</p>
+        </section>
+
+        <section>
+          <h2>3. Data Stored on Your Device</h2>
+          <p>Your filter rules, Connect unit price, dismissed job IDs, local trial and license key state, and any proposals you save in the ROI Ledger are stored in Chrome's local extension storage (<code>chrome.storage.local</code>) on your device. You can clear the ledger, reset settings, and remove your license key in the Side Panel. CSV export is a Pro feature. Uninstalling ConnectGuard deletes all data it has stored.</p>
+        </section>
+
+        <section>
+          <h2>4. Optional Pro License Verification (Polar.sh)</h2>
+          <p>If you choose to purchase ConnectGuard Pro and enter a license key, ConnectGuard sends only your license key and our Polar organization ID to <code>https://api.polar.sh/v1/customer-portal/license-keys/validate</code> when you activate it and automatically while a key is saved, normally about once a day. That request never includes Upwork data, URLs, or browsing history, and ConnectGuard does not store your purchase email. Payment processing and tax compliance are handled directly by Polar.sh as Merchant of Record.</p>
+        </section>
+
+        <section>
+          <h2>5. Analytics, Website Hosting, and Advertising</h2>
+          <p>ConnectGuard contains zero third-party analytics, zero behavioral tracking, and zero advertising SDKs. This documentation website is hosted on GitHub Pages and loads web fonts from Google Fonts; the Chrome extension itself loads zero external scripts or fonts.</p>
+        </section>
+
+        <section>
+          <h2>6. Limited Use</h2>
+          <p>ConnectGuard's use of information it handles complies with the Chrome Web Store User Data Policy, including the Limited Use requirements. We do not sell user data, use it for advertising or creditworthiness, or let anyone read it.</p>
+        </section>
+
+        <section>
+          <h2>7. Contact &amp; Disclaimer</h2>
+          <p>If you have questions about this privacy policy or your ConnectGuard Pro license, email us at <a href="mailto:connectguard.app@gmail.com" style="color: var(--p-accent);">connectguard.app@gmail.com</a> or manage billing anytime via the <a href="https://polar.sh/connectguard/portal" target="_blank" rel="noopener noreferrer" style="color: var(--p-accent);">Polar.sh customer portal</a>. ConnectGuard is an independent browser tool and is not affiliated with, endorsed by, or sponsored by Upwork Global Inc.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+</body>
+</html>
